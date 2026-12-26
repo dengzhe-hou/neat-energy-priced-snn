@@ -1,6 +1,6 @@
 # A spiking decoder trained with the energy price of its spikes
 
-Entry of team SendaiSpikes (Dengzhe Hou) to the [NEAT Open Hardware Challenge](https://www.neat-symposium.org/Challenge/).
+Entry of team SendaiSpikes to the [NEAT Open Hardware Challenge](https://www.neat-symposium.org/Challenge/).
 
 The circuit decodes two-dimensional finger velocity from the spikes of 96 electrodes. It is a recurrent spiking network of 240 neurons for sky130, placed and routed once for the three recording sessions. It builds on two earlier entries and aims at low power. Its hidden spikes are charged for their energy during training.
 
@@ -81,7 +81,3 @@ needs Python with NumPy and PyTorch and runs on one CPU thread. `pipeline/snn_tr
 - One set of seeds per configuration, three sessions of one monkey.
 - The power is a simulation of the routed circuit over the first 5000 test bins at the typical corner, made with our installation of the tools.
 - The effects of the clock per group, of fewer neurons and of longer training are not separated from the rest when the design is compared with masiha_1.
-
-## Use of AI
-
-Claude Code (Anthropic) wrote the changes to the training code and the circuit, ran the experiments and the official scripts, and drafted this text. OpenAI Codex set up the tools and ran earlier reference models. Dengzhe Hou set the goal and the limits and is responsible for the entry.
